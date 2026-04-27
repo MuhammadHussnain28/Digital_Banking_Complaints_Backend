@@ -43,3 +43,5 @@ app.get("/" , (req , res)=>{
 app.listen(PORT , ()=>{
     console.log(`Server Listening On: http://localhost:${PORT}`)
 })
+
+export default app;
